@@ -1,0 +1,10 @@
+body {background: white;font-family: Georgia, serif;}
+table{width: 820px; margin : 20px auto; border: 4px solid gray; border-collapse: separate; border-spacing: 6px; background: white }
+th{background: yellow; color: red; font-size: 20px; text-align: center; padding: 10px; border: 2px solid gray }
+td{background: lightskyblue; border: 2px solid gray; padding: 10px 20px; font-size: 22px}
+td:first-child{width:190px;}
+textarea{width:350px;height: 90px;}
+input[type="text"],
+input[type="password"]{width: 320px; height : 30px}
+.button-row{text-align: center;}
+.button-row button{width:240px; height: 60px; font-size :18px}
